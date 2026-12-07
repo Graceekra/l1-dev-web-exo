@@ -1,0 +1,4 @@
+1. le dossier de travail est l'espace ou l'on modifie ses fichiers. la zone de préparation (git add) quant a elle sélectionne les fichiers a sauvegarder. l'historique (git commit) enregistre définitivement cete sauvegarde.
+Avant git add, git status afficheles fichiers modifiés ou non suivis (en rouge). Apres git add, il affiche les fichiers prets a etre enregistrés(en vert).
+Un message clair permet de savoir rapidement ce qui a changé a chaque sauvegarde, ce qui aide a se relire ou a travailler a plusieurs.
+Git est le logiciel sur l'ordinateur qui gere l'historique des versions. GitHub est le site web qui héberge les projets en ligne.
