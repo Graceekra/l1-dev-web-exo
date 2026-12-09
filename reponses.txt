@@ -1,4 +1,11 @@
-1. le dossier de travail est l'espace ou l'on modifie ses fichiers. la zone de préparation (git add) quant a elle sélectionne les fichiers a sauvegarder. l'historique (git commit) enregistre définitivement cete sauvegarde.
-Avant git add, git status afficheles fichiers modifiés ou non suivis (en rouge). Apres git add, il affiche les fichiers prets a etre enregistrés(en vert).
-Un message clair permet de savoir rapidement ce qui a changé a chaque sauvegarde, ce qui aide a se relire ou a travailler a plusieurs.
-Git est le logiciel sur l'ordinateur qui gere l'historique des versions. GitHub est le site web qui héberge les projets en ligne.
+1-QUELLE EST LA DIFFERENCE FAITE-VOUS ENTRE LE DOSSIER DE TRAVAIL, LA ZONE DE PRESENATION (GIT ADD) ET L'HISTORIQUE (git commit)
+-Le dossier de travail contient les fichiers actuels que l'on modifie directementsur l'ordinateur.
+-La  zone de preparation (git add) selectionne les chargemeents a sauvegarder.
+-L'historique (git commit) enregistre definitivement dans le depot.
+2-A QUOI SERT GIT STATUS AVANT ET APRES UN GIT GIT ADD
+-Avant git add, il affiche en rouge les fichiers modifiés ou non suivis; apres git add il confirme en vert ceux qui sont prets a etre validés dans le prochain commit
+3-POURQUOI ECRIT-ON UN MESSAGE CLAIR APRES -M DANS GIT COMMIT -M "..."?
+un message clair résume le changrment effectué pour retrouver faciment une version et faciliter le suivi du projets
+4- QUELLE EST LA DIFFERENCEENTRE GIT ET GITHUB?
+GIT: c'est l'outil local qui gere les versions de votre code.
+GITHUB:est une plateforme en ligne qui héberge des dépots git distants et facilite le partage, la sauvet le travail collaboratif.
